@@ -1,0 +1,16 @@
+{
+  "name": "Evidence DPH",
+  "short_name": "DPH",
+  "start_url": "/foto",
+  "display": "standalone",
+  "background_color": "#f3ead8",
+  "theme_color": "#f3ead8",
+  "lang": "cs",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

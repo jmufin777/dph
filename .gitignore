@@ -1,0 +1,30 @@
+# ── Dependencies & build ──────────────────────────────────────
+**/node_modules/
+**/.next/
+**/out/
+**/dist/
+**/.pnp
+**/.pnp.*
+**/coverage/
+*.tsbuildinfo
+
+# ── Secrets & env ─────────────────────────────────────────────
+**/.env
+**/.env.local
+**/.env.*.local
+!**/.env.example
+**/secrets/
+*.pem
+
+# ── Local data ────────────────────────────────────────────────
+/data/
+web/data/
+vision/ocr
+
+# ── Misc ──────────────────────────────────────────────────────
+**/.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.vercel

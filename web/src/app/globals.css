@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f3ead8;
+  --paper-deep: #e4d6bb;
+  --card: #fffdf7;
+  --ink: #1c1915;
+  --ink-soft: #5c5346;
+  --muted: #8a7d68;
+  --line: #c9b89a;
+  --stamp: #9b2c2c;
+  --ledger: #2f4a3a;
+  --ok: #2f4a3a;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-deep: var(--paper-deep);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-stamp: var(--stamp);
+  --color-ledger: var(--ledger);
+  --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-instrument);
+  --font-mono: var(--font-geist-mono);
+}
+
+html,
+body {
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+h1,
+h2,
+.serif {
+  font-family: var(--font-serif), ui-serif, Georgia, serif;
+}
+
+.paper-grid {
+  background-image:
+    linear-gradient(to right, rgb(196 181 154 / 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(196 181 154 / 0.28) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.stamp {
+  border: 2px solid var(--stamp);
+  color: var(--stamp);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
